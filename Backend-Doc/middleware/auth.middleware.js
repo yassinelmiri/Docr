@@ -16,6 +16,8 @@ const authMiddleware = async (req, res, next) => {
     
     // Récupérer le token depuis l'en-tête
     const token = req.header('Authorization')?.replace('Bearer ', '');
+    console.log('hello ',token);
+    
     
     if (!token) {
       throw new Error('Token manquant');

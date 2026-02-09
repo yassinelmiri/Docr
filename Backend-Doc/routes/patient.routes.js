@@ -4,7 +4,6 @@ const { PatientController } = require('../controllers/patient.controller');
 const authMiddleware = require('../middleware/auth.middleware');
 
 // Protection de toutes les routes
-router.use(authMiddleware);
 
 // CRUD Patients
 router.post('/', PatientController.createPatient);

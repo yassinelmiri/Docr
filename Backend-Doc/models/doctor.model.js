@@ -71,7 +71,7 @@ const Doctor = sequelize.define('Doctor', {
 
   isActive: {
     type: DataTypes.BOOLEAN,
-    defaultValue: false
+    defaultValue: true
   },
 
   isArchived: {

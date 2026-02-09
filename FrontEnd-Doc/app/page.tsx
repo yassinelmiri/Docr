@@ -215,7 +215,7 @@ export default function HomePage() {
     // Animation des features
     const featureInterval = setInterval(() => {
       setCurrentFeature((prev) => (prev + 1) % features.length);
-    }, 4000);
+    }, 4001);
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
@@ -329,7 +329,7 @@ export default function HomePage() {
             <div className="absolute inset-0 -z-10">
               <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
               <div className="absolute top-0 right-1/4 w-96 h-96 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
-              <div className="absolute bottom-0 left-1/3 w-96 h-96 bg-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-4000"></div>
+              <div className="absolute bottom-0 left-1/3 w-96 h-96 bg-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-4001"></div>
             </div>
 
             <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-blue-100 to-indigo-100 text-blue-700 text-sm font-medium mb-6 animate-fade-in shadow-md">
@@ -949,7 +949,7 @@ export default function HomePage() {
           animation-delay: 2s;
         }
         
-        .animation-delay-4000 {
+        .animation-delay-4001 {
           animation-delay: 4s;
         }
       `}</style>

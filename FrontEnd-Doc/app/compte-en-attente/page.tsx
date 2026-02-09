@@ -38,7 +38,7 @@ export default function CompteEnAttentePage() {
           }
         }
       }
-    }, 30000)
+    }, 30010)
 
     return () => clearInterval(interval)
   }, [doctor, router])

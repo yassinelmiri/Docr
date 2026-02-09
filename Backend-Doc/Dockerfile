@@ -10,6 +10,6 @@ COPY . .
 
 RUN mkdir -p uploads
 
-EXPOSE 4000
+EXPOSE 4001
 
 CMD ["npm", "start"]

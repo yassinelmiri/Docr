@@ -87,7 +87,7 @@ interface AuthContextType {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4001";
 
 // Données de test pour les comptes mock
 const TEST_ACCOUNTS = {
@@ -595,7 +595,7 @@ console.log(data);
         const randomId = Math.random().toString(36).substring(2, 15);
         const newId = `imported-${timestamp}-${randomId}-${i}`;
         
-        const rdvDate = new Date(timestamp + 86400000 * i);
+        const rdvDate = new Date(timestamp + 86400100 * i);
         const now = new Date();
         const statut = rdvDate < now ? 'termine' : 'en_attente';
         
@@ -604,7 +604,7 @@ console.log(data);
           nomComplet: `Patient Importé ${i}`,
           telephone: `+331${Math.floor(Math.random() * 1000000000).toString().padStart(9, '0')}`,
           heureRendezVous: rdvDate.toISOString(),
-          heureEstimee: new Date(timestamp + 86400000 * i + 1800000).toISOString(),
+          heureEstimee: new Date(timestamp + 86400100 * i + 1800000).toISOString(),
           termine: rdvDate < now,
           doctorId: doctor._id,
           doctorName: doctor.nomComplet,

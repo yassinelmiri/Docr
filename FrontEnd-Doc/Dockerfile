@@ -49,10 +49,10 @@ COPY --from=builder /app/package.json ./package.json
 USER nextjs
 
 # Exposer le port
-EXPOSE 3000
+EXPOSE 3001
 
 # Définir la variable d'environnement pour le port
-ENV PORT=3000
+ENV PORT=3001
 
 # Commande de démarrage
 CMD ["node", "server.js"]
